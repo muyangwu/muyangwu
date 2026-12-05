@@ -33,6 +33,7 @@ focus:     [AI agents & MCP, distributed data platforms, developer tooling]
 - 🔁 Enabled **~50 teams** to generate migration PRs across **~200 repos** with human-approved agent workflows
 - ⚡ Architected Box's **File Iterator Service** — Scala/Kafka/Spark, **70K+ objects/sec** over billions of objects
 - 💸 Led a dataset-migration platform estimated at **$10M** in savings over one year
+- 🎙️ Building **[OpenSDI](https://muyangwu.github.io/opensdi/)**, an open-source voice AI mock interviewer for system design
 - 🎮 Side project: **[Next Arc](https://muyangwu.github.io/next-arc-waitlist/)**, an iPhone RPG powered by your real-life habits
 
 ### 🛠️ Tech stack
@@ -48,13 +49,22 @@ focus:     [AI agents & MCP, distributed data platforms, developer tooling]
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://muyangwu.github.io/opensdi/">🎙️ OpenSDI</a></h4>
+      Practice system design out loud. An open-source voice AI interviewer that reads your whiteboard, runs timed phases and scores you against mid, senior and staff+ bars.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/status-pre--alpha-5eead4?style=flat-square" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://muyangwu.github.io/next-arc-waitlist/">🌅 Next Arc</a></h4>
       Your habits, minus the checklist. An iPhone RPG where the sleep, steps and workouts your phone already records level up your hero.
       <br/><br/>
       <img src="https://img.shields.io/badge/status-waitlist%20open-c9743a?style=flat-square" />
       <img src="https://img.shields.io/badge/iOS-Apple%20Health-000000?style=flat-square&logo=apple" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
       <h4><a href="https://muyangwu.github.io">🌐 Portfolio</a></h4>
       My work, experience and resume in one place — AI agents, data platforms, and the projects in between.
       <br/><br/>
