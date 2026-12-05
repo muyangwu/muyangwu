@@ -66,12 +66,12 @@ focus:     [AI agents & MCP, distributed data platforms, developer tooling]
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muyangwu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muyangwu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muyangwu&theme=tokyonight" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muyangwu&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muyangwu&bg_color=0b1020&color=22d3ee&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muyangwu&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
